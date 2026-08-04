@@ -3,9 +3,11 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-st.set_page_config(page_title="Marketing Campaign Dashboard", layout="wide")
+st.set_page_config(page_title="Marketing Companing Dashboard", layout="wide")
 col1, col2 = st.columns(2, border=True)
-col1.page_link("pages/app.py", label="Marketing Campaign Dashboard (1º Painel)", icon="💳")
+col1.page_link(
+    "pages/app.py", label="Marketing Campaign Dashboard (1º Painel)", icon="💳"
+)
 col2.page_link(
     "pages/machine.py", label="Machine Learning (2º Painel)", icon="📊"
 )
